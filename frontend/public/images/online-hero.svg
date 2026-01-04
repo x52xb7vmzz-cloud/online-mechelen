@@ -1,0 +1,26 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6f3c" />
+      <stop offset="100%" stop-color="#20c997" />
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7f2e8" />
+      <stop offset="100%" stop-color="#efe8da" />
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="552" height="372" rx="28" fill="url(#g2)" stroke="#0f141c" stroke-width="2" />
+  <rect x="60" y="80" width="220" height="140" rx="20" fill="#0f141c" />
+  <rect x="88" y="110" width="164" height="80" rx="12" fill="#f7f2e8" />
+  <rect x="320" y="80" width="220" height="28" rx="14" fill="url(#g1)" />
+  <rect x="320" y="126" width="180" height="12" rx="6" fill="#0f141c" opacity="0.2" />
+  <rect x="320" y="150" width="140" height="12" rx="6" fill="#0f141c" opacity="0.2" />
+  <rect x="320" y="200" width="220" height="160" rx="20" fill="#ffffff" stroke="#0f141c" stroke-width="2" />
+  <circle cx="370" cy="250" r="24" fill="#ff6f3c" />
+  <circle cx="430" cy="250" r="24" fill="#20c997" />
+  <circle cx="490" cy="250" r="24" fill="#f6c66a" />
+  <path d="M60 320H280" stroke="#0f141c" stroke-width="2" stroke-linecap="round" />
+  <path d="M60 345H240" stroke="#0f141c" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  <text x="80" y="290" font-family="Space Grotesk, sans-serif" font-size="28" fill="#0f141c">OnLine</text>
+  <text x="80" y="316" font-family="Space Grotesk, sans-serif" font-size="12" fill="#2b3038">Mechelen</text>
+</svg>

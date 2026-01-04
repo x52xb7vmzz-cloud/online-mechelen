@@ -1,0 +1,15 @@
+<svg width="520" height="360" viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="360" rx="26" fill="#f7f2e8" />
+  <rect x="32" y="48" width="456" height="120" rx="18" fill="#0f141c" />
+  <rect x="56" y="72" width="160" height="72" rx="10" fill="#f7f2e8" />
+  <rect x="240" y="72" width="224" height="18" rx="9" fill="#ff6f3c" />
+  <rect x="240" y="102" width="180" height="10" rx="5" fill="#ffffff" opacity="0.7" />
+  <rect x="32" y="200" width="456" height="112" rx="18" fill="#ffffff" />
+  <circle cx="100" cy="256" r="22" fill="#20c997" />
+  <circle cx="170" cy="256" r="22" fill="#f6c66a" />
+  <circle cx="240" cy="256" r="22" fill="#ff6f3c" />
+  <rect x="300" y="230" width="160" height="12" rx="6" fill="#0f141c" opacity="0.15" />
+  <rect x="300" y="252" width="120" height="12" rx="6" fill="#0f141c" opacity="0.15" />
+  <text x="60" y="132" font-family="Space Grotesk, sans-serif" font-size="18" fill="#f7f2e8">OnLine</text>
+  <text x="60" y="152" font-family="Space Grotesk, sans-serif" font-size="10" fill="#f7f2e8">Mechelen</text>
+</svg>
